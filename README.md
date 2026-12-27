@@ -1,2 +1,2 @@
 # elgarawanyfarida-glitch.github.io
-website
+website that teaches people about ai
